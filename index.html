@@ -1,0 +1,307 @@
+<!-- ==================== index.html ==================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALORA COLLECTIVE · Guest House & Venue</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ====== NAVIGATION ====== -->
+    <nav class="navbar" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="" alt="ALORA COLLECTIVE" id="navLogo" />
+                <span>ALORA</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" id="adminLink"><i class="fas fa-lock"></i> Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="home" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&h=900&fit=crop&crop=center');">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Welcome to <span>ALORA COLLECTIVE</span></h1>
+                <p>Luxury accommodation &amp; premier venue in the heart of Bethal, Mpumalanga.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/27828218193?text=Hello%20ALORA%20COLLECTIVE!%20I'd%20like%20to%20make%20a%20booking%20or%20enquire%20about%20your%20services." target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="tel:+27828218193" class="btn btn-call">
+                        <i class="fas fa-phone"></i> Call Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== ABOUT ====== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span>ALORA</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p id="aboutText">
+                        Welcome to <strong>ALORA COLLECTIVE ACCOMMODATION AND VENUE</strong> — where comfort meets elegance.
+                        Nestled at <strong>643, 2 Festenstein Ave, Bethal 2309, Mpumalanga</strong>, we offer a serene escape
+                        for travelers, business delegates, and event hosts. Our guest house combines modern amenities with
+                        warm South African hospitality, ensuring every stay is unforgettable.
+                    </p>
+                    <p>
+                        Whether you're planning a corporate conference, a dream wedding, or a relaxing getaway,
+                        ALORA COLLECTIVE provides the perfect setting. Our venue spaces are versatile, our rooms are
+                        thoughtfully curated, and our service is second to none.
+                    </p>
+                    <div class="about-info">
+                        <div><i class="fas fa-map-marker-alt"></i> <span id="bizAddressDisplay">643, 2 Festenstein Ave, Bethal 2309</span></div>
+                        <div><i class="fas fa-phone"></i> <span id="bizPhoneDisplay">082 821 8193</span></div>
+                        <div><i class="fab fa-whatsapp"></i> <span id="bizWhatsappDisplay">+27 82 821 8193</span></div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop&crop=center" alt="ALORA COLLECTIVE Guest House" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== SERVICES ====== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <div class="services-grid" id="servicesGrid">
+                <!-- Rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY ====== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Photo <span>Gallery</span></h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <p><i class="fas fa-map-pin"></i> <span id="bizAddressContact">643, 2 Festenstein Ave, Bethal 2309</span></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+27828218193" id="bizPhoneContact">082 821 8193</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/27828218193" target="_blank" id="bizWhatsappContact">+27 82 821 8193</a></p>
+                    <div class="contact-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <input type="text" placeholder="Subject" />
+                    <textarea rows="5" placeholder="Message…" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 <strong>ALORA COLLECTIVE</strong> — Accommodation &amp; Venue. All rights reserved.</p>
+            <p class="footer-credit">Designed with <i class="fas fa-heart"></i> in Mpumalanga</p>
+        </div>
+    </footer>
+
+    <!-- ====== ADMIN PANEL (Modal) ====== -->
+    <div class="admin-modal" id="adminModal">
+        <div class="admin-modal-content">
+            <div class="admin-modal-header">
+                <h2><i class="fas fa-lock"></i> Admin Dashboard</h2>
+                <button class="admin-modal-close" id="adminModalClose">&times;</button>
+            </div>
+            <div class="admin-modal-body" id="adminModalBody">
+
+                <!-- Login Form -->
+                <div id="adminLoginForm">
+                    <p>Enter your admin password to continue.</p>
+                    <div class="admin-form-group">
+                        <input type="password" id="adminPassword" placeholder="Admin Password" />
+                        <button class="btn btn-primary" id="adminLoginBtn">Login</button>
+                    </div>
+                    <p style="color:#999;font-size:0.85rem;margin-top:0.5rem;">Default: <strong>admin123</strong></p>
+                </div>
+
+                <!-- Dashboard -->
+                <div id="adminDashboard" style="display:none;">
+                    <div class="admin-tabs">
+                        <button class="admin-tab active" data-tab="tabServices">Services</button>
+                        <button class="admin-tab" data-tab="tabGallery">Gallery</button>
+                        <button class="admin-tab" data-tab="tabBusiness">Business</button>
+                    </div>
+
+                    <!-- Tab: Services -->
+                    <div class="admin-tab-content active" id="tabServices">
+                        <div class="admin-toolbar">
+                            <button class="btn btn-primary btn-sm" id="addServiceBtn"><i class="fas fa-plus"></i> Add Service</button>
+                        </div>
+                        <div class="admin-table-wrap">
+                            <table class="admin-table" id="adminServicesTable">
+                                <thead><tr><th>Image</th><th>Title</th><th>Price</th><th>Actions</th></tr></thead>
+                                <tbody id="adminServicesBody"></tbody>
+                            </table>
+                        </div>
+                        <!-- Add/Edit Service Form -->
+                        <div class="admin-form-panel" id="serviceFormPanel" style="display:none;">
+                            <h4 id="serviceFormTitle">Add Service</h4>
+                            <input type="hidden" id="serviceFormId" />
+                            <div class="admin-form-group">
+                                <label>Title</label>
+                                <input type="text" id="serviceFormTitleInput" placeholder="Service title" />
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Description</label>
+                                <textarea id="serviceFormDescInput" placeholder="Description…" rows="3"></textarea>
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Price</label>
+                                <input type="text" id="serviceFormPriceInput" placeholder="e.g. R1500 / night" />
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Image URL</label>
+                                <input type="text" id="serviceFormImageInput" placeholder="https://example.com/image.jpg" />
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Or upload image (drag & drop or click)</label>
+                                <div class="drop-zone" id="serviceDropZone">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p>Drop image here or click to browse</p>
+                                    <input type="file" id="serviceFormImageFile" accept="image/*" style="display:none;" />
+                                </div>
+                            </div>
+                            <div class="admin-form-actions">
+                                <button class="btn btn-primary" id="serviceFormSave">Save</button>
+                                <button class="btn btn-secondary" id="serviceFormCancel">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Gallery -->
+                    <div class="admin-tab-content" id="tabGallery">
+                        <div class="admin-toolbar">
+                            <button class="btn btn-primary btn-sm" id="addGalleryBtn"><i class="fas fa-plus"></i> Add Image</button>
+                        </div>
+                        <div class="admin-gallery-grid" id="adminGalleryGrid">
+                            <!-- Rendered by JS -->
+                        </div>
+                        <!-- Add Gallery Form -->
+                        <div class="admin-form-panel" id="galleryFormPanel" style="display:none;">
+                            <h4>Add Gallery Image</h4>
+                            <div class="admin-form-group">
+                                <label>Image URL</label>
+                                <input type="text" id="galleryFormImageInput" placeholder="https://example.com/image.jpg" />
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Or upload image (drag & drop or click)</label>
+                                <div class="drop-zone" id="galleryDropZone">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <p>Drop image here or click to browse</p>
+                                    <input type="file" id="galleryFormImageFile" accept="image/*" style="display:none;" />
+                                </div>
+                            </div>
+                            <div class="admin-form-group">
+                                <label>Caption (optional)</label>
+                                <input type="text" id="galleryFormCaptionInput" placeholder="Caption…" />
+                            </div>
+                            <div class="admin-form-actions">
+                                <button class="btn btn-primary" id="galleryFormSave">Save</button>
+                                <button class="btn btn-secondary" id="galleryFormCancel">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Business -->
+                    <div class="admin-tab-content" id="tabBusiness">
+                        <h4>Business Information</h4>
+                        <div class="admin-form-group">
+                            <label>Business Name</label>
+                            <input type="text" id="bizName" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Address</label>
+                            <input type="text" id="bizAddress" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Phone</label>
+                            <input type="text" id="bizPhone" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>WhatsApp</label>
+                            <input type="text" id="bizWhatsapp" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>About Text</label>
+                            <textarea id="bizAbout" rows="4"></textarea>
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Logo URL</label>
+                            <input type="text" id="bizLogo" placeholder="https://example.com/logo.png" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Or upload logo (drag & drop or click)</label>
+                            <div class="drop-zone" id="logoDropZone">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Drop image here or click to browse</p>
+                                <input type="file" id="bizLogoFile" accept="image/*" style="display:none;" />
+                            </div>
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Hero Background URL</label>
+                            <input type="text" id="bizHero" placeholder="https://example.com/hero.jpg" />
+                        </div>
+                        <div class="admin-form-group">
+                            <label>Or upload hero image (drag & drop or click)</label>
+                            <div class="drop-zone" id="heroDropZone">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Drop image here or click to browse</p>
+                                <input type="file" id="bizHeroFile" accept="image/*" style="display:none;" />
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" id="bizSaveBtn">Save Business Info</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== SCRIPTS ====== -->
+    <script src="script.js"></script>
+</body>
+</html>
